@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather Check</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <form onsubmit="getWeather(); return false;">
+      <input type="text" name="cityname" id="cityname" placeholder="Enter city">
+      <button type="submit">Get Weather</button>
+    </form>
+
+    <div id="weather" class="result-box">
+      <p>Weather results will appear here.</p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
